@@ -1,0 +1,164 @@
+:root {
+--50-text: #f0c4d9;
+
+--20-background: #080608;
+--50-background: #13061d;
+--60-background: #1c092a;
+--70-background: #371155;
+
+--50-primary: #86009e;
+--secondary: #6e4642;
+--accent: #b2877f;
+
+--hg-2: 2em;
+--hg-3: 3em;
+--hg-4: 4em;
+
+--wd-4: 8em;
+--wd-12: 24em;
+
+--pd-1: 8px;
+
+--apar-text-size: 20;
+
+--heading-font: "0xProto";
+}
+
+@font-face {
+    font-family: "0xProto";
+    src: url('font/0xProto.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html {
+	padding: 0px;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+
+	margin: 0px;
+	padding: 0px;
+	
+	top: 0px;
+	
+	background: var(--50-background);
+	color: var(--50-text);
+}
+
+nav {
+	margin: 0;
+
+	width: 100%;
+	height: var(--hg-3);
+	border-bottom: 1px solid var(--20-background);
+}
+
+.nav-links {
+	padding: 0;
+	margin: 0;
+	height: 100%;
+
+	background: var(--60-background);
+	list-style-type: none;
+}
+
+.nav-links > li {
+	width: var(--wd-4);
+	height: 100%;
+
+	text-align: center;
+	vertical-align: sub;
+	
+	float: left;
+
+	font-family: var(--heading-font);
+
+	a {
+		line-height: 100%;
+		vertical-align: middle;
+	}
+}
+
+.nav-links > li:hover {
+	background: var(--70-background);
+}
+
+main {
+	display: flex;
+	margin: auto;
+	flex-direction: column;
+	justify-content: left;
+	width: 60ch;
+}
+
+h1 {font-family: var(--heading-font)}
+h2 {font-family: var(--heading-font)}
+
+.app-apar {
+	display: block;
+	text-align: center;
+	background: var(--60-background);
+	padding: var(--pd-1);
+
+	border-radius: var(--pd-1);
+}
+
+#apar-input {
+	margin: auto;
+
+	height: 1em;
+	width: var(--wd-12);
+	
+	padding: 4px;
+	font-size: var(--apar-text-size);
+
+	border: none;
+	border-radius: var(--pd-1);
+	background: var(--20-background);
+	color: var(--text);
+
+	user-select: none;
+	outline: none;
+
+	&:focus {
+		outline: 1px solid var(--accent);
+	}
+}
+
+
+#apar-result {
+	margin: auto;
+	margin-top: var(--pd-1);
+	
+	padding: 4px;
+
+	width: var(--wd-12);
+	height: 1em;
+	
+	text-align: right;
+
+	font-size: var(--apar-text-size);
+	
+	background: var(--20-background);
+	
+	border: 1px solid transparent;
+	border-radius: var(--pd-1);
+
+	transition-duration: 1s;
+}
+
+#apar-result.apar-copy {
+	border: 1px solid var(--50-primary);
+}
+
+.apar-desc {
+	margin-top: var(--pd-1);
+	text-align: left;
+	width: 100%;
+}
+.rules {
+	column-count: 3
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="./theme.css">
+	</head>
+	<body>
+		<nav>
+			<ul class="nav-links">
+				<li><a>arabic parser</a></li>
+			</ul>
+		</nav>
+
+		<main>
+			<h1>Arabic Parser</h1>
+			<div class="app-apar">
+				<input type="text" id="apar-input"></input>
+				<br>
+				<div id="apar-result"> </div>
+				<div class="apar-desc">
+					Try out the arabic Parser! 
+				</div>
+			</div>
+			<h2>How the Parser works</h2>
+			Just write the latin letters in the upper box and copy the result down below. By clicking on the box, you copy all the text automatically.
+			<p>
+			The following simple characters can be written, using digraphs and capital letters. They approximate the sound produced in Arabic.
+			Any dark consonant, "ع" and "خ" use capitals.
+			Fricatives use digraphs, like th and sh.
+			</p>
+			<div class="rules">
+				<div class="rule">A &#x2192 ا</div>
+				<div class="rule">b &#x2192 ب</div>
+				<div class="rule">t &#x2192 ت</div>
+				<div class="rule">th &#x2192 ث</div>
+				<div class="rule">j &#x2192 ج</div>
+				<div class="rule">x &#x2192 ح</div>
+				<div class="rule">X &#x2192 خ</div>
+				<div class="rule">d &#x2192 د</div>
+				<div class="rule">dh &#x2192 ذ</div>
+				<div class="rule">r &#x2192 ر</div>
+				<div class="rule">z &#x2192 ز</div>
+				<div class="rule">s &#x2192 س</div>
+				<div class="rule">sh &#x2192 ش</div>
+				<div class="rule">S &#x2192 ص</div>
+				<div class="rule">D &#x2192 ص</div>
+				<div class="rule">T &#x2192 ط</div>
+				<div class="rule">Th &#x2192 ظ</div>
+				<div class="rule">E &#x2192 ع</div>
+				<div class="rule">g &#x2192 غ</div>
+				<div class="rule">f &#x2192 ف</div>
+				<div class="rule">q &#x2192 ق</div>
+				<div class="rule">k &#x2192 ك</div>
+				<div class="rule">l &#x2192 ل</div>
+				<div class="rule">m &#x2192 م</div>
+				<div class="rule">n &#x2192 ن</div>
+				<div class="rule">H &#x2192 ه</div>
+				<div class="rule">U &#x2192 و</div>
+				<div class="rule">I &#x2192 ي</div>
+			</div>
+
+			<h2>Vowels and حركات</h2>
+			<p>
+			Vowels can be left out or added.
+			lxm and lax_mu are "لحم" and "لَحْمُ" respectively.
+			The تنوين can be added, using Capital n.
+			</p>
+			<div class="rules">
+				<div class="rule">a &#x2192 فتحة</div>
+				<div class="rule">i &#x2192 كسرة</div>
+				<div class="rule">u &#x2192 ضمّة</div>
+				<div class="rule">_ &#x2192 سكون</div>
+				<div class="rule">aN &#x2192 فتحتان</div>
+				<div class="rule">iN &#x2192 كسرتان</div>
+				<div class="rule">uN &#x2192 ضمّتان</div>
+			</div>
+
+			<h1>شدّة and مدّة</h1>
+			If a letter gets repeated, it is automatically collected into itself and the appropriate elongation marker.
+			To stop this from happening, you need to break them apart, using a "'" or "'_" character.
+			<div class="rules">
+				<div class="rule">bb &#x2192 بّ</div>
+				<div class="rule">b'b &#x2192 بب</div>
+				<div class="rule">AA &#x2192 آ</div>
+				<div class="rule">A'A &#x2192 اأ</div>
+				<div class="rule">A'_A &#x2192 اا</div>
+			</div>
+
+
+			<h1>ة and other non alphabetical characters</h1>
+			<p>
+			the following characters, not in the alphabet can be written. The ء follows the حركات, so when written in explicitly, only one "i" for one expression would be necessary. ('iA, 'Ai and 'iAi all lead to the ء below).
+			If not in front of an ا, "'" produces the ء variants on its own.
+			</p>
+			<div class="rules">
+				<div class="rule">e &#x2192 ة</div>
+				<div class="rule">Ah &#x2192 ى</div>
+				<div class="rule">'A, 'aA, 'uA &#x2192 أ</div>
+				<div class="rule">'iA &#x2192 إ</div>
+				<div class="rule">'I &#x2192 ئ</div>
+				<div class="rule">'U &#x2192 ؤ</div>
+				<div class="rule">'Ah &#x2192 ىٔ</div>
+				<div class="rule">'a, 'u &#x2192  ٔ (just ء above)</div>
+				<div class="rule">'i &#x2192  ٕ (just ء below)</div>
+				<div class="rule">'' &#x2192 ء</div>
+			</div>
+		</main>
+		<script type="module" src="script.js"></script> 
+	</body>
+</html>
